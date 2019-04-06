@@ -1,0 +1,21 @@
+![BPSignShop Logo](https://bptube.github.io/images/BPSignShop.png)
+# About
+_BPSignShop is a creation of BPsysGamer, and is released through a GNU license, for which you are free to adapt it to your liking. I only ask you to give the corresponding credits._
+
+##Websites of interest:
+* Twitter: [@bpsysvideos](https://twitter.com/bpsysvideos)
+* Facebook: [BPsys in Facebook](https://www.facebook.com/bpsysoficial)
+* Youtube: [BPsys Gamer](https://www.youtube.com/user/kingworldsoft)
+
+***
+#Guide to use the plugins
+* How to install
+* How to create the Sell Sign
+* How to create the Buy Sign
+* How to create the Random Sign
+
+***
+
+_
+Remember to report the errors please
+_
