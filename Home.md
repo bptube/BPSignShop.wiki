@@ -14,7 +14,7 @@ _ BPSignShop is a creation of BPsysGamer, and is released through a GNU license,
 * [How to create the Sell Sign](https://github.com/bptube/BPSignShop/wiki/How-to-create-the-Sell-Sign)
 * [How to create the Buy Sign](https://github.com/bptube/BPSignShop/wiki/How-to-create-the-Buy-Sign)
 * [How to create the Random Sign](https://github.com/bptube/BPSignShop/wiki/How-to-create-the-Random-Sign)
-* How to create the Free Sign
+* [How to create the Free Sign](https://github.com/bptube/BPSignShop/wiki/How-to-create-the-Free-Sign)
 
 ***
 
