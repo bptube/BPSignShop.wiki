@@ -9,7 +9,7 @@ _ BPSignShop is a creation of BPsysGamer, and is released through a GNU license,
 
 ***
 # Guide to use the plugins
-* How to install
+* [How to install](https://github.com/bptube/BPSignShop/wiki/How-to-install)
 * How to grant permission
 * How to create the Sell Sign
 * How to create the Buy Sign
