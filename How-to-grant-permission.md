@@ -10,3 +10,6 @@ description: Allows player to delete a admin shop
 3. bpsignshop.bphelp:
 default: op
 description: Get help on BPSignShop
+4. bpsignshop.bpitem:
+default: false
+description: Show the name and id of the item you have in your hand
