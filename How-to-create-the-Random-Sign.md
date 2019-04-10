@@ -10,6 +10,7 @@ Enter in:
 `
 plugin_data/BPSignShop/bprandom/
 `
+
 Find the file of your store, it will say the name of your world and the location (xyz).
 
 Edit as follows: 
